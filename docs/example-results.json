@@ -1,0 +1,98 @@
+{
+  "vehicles": 3,
+  "deadline_s": 10.0,
+  "scenarios": 128,
+  "seed_start": 1000,
+  "metrics": {
+    "edge_only": {
+      "success": 0,
+      "timeout": 128,
+      "oom": 0,
+      "success_rate": 0.0,
+      "mean_quality": 0.5082057834457023,
+      "mean_latency_s": 189.37767284150755,
+      "p95_latency_s": 1189.1378314885244,
+      "mean_efficiency": 0.0
+    },
+    "source_only_prefill": {
+      "success": 0,
+      "timeout": 123,
+      "oom": 5,
+      "success_rate": 0.0,
+      "mean_quality": 0.5082057834457023,
+      "mean_latency_s": 205.95566883186126,
+      "p95_latency_s": 1251.8626658493217,
+      "mean_efficiency": 0.0
+    },
+    "equal_split": {
+      "success": 0,
+      "timeout": 118,
+      "oom": 10,
+      "success_rate": 0.0,
+      "mean_quality": 0.5082057834457023,
+      "mean_latency_s": 152.56257312257117,
+      "p95_latency_s": 648.0959732299616,
+      "mean_efficiency": 0.0
+    },
+    "capacity_weighted": {
+      "success": 1,
+      "timeout": 117,
+      "oom": 10,
+      "success_rate": 0.0078125,
+      "mean_quality": 0.5082057834457023,
+      "mean_latency_s": 23.59053707028716,
+      "p95_latency_s": 34.35602731428189,
+      "mean_efficiency": 0.00017760017887493023
+    },
+    "capacity_grid_search": {
+      "success": 128,
+      "timeout": 0,
+      "oom": 0,
+      "success_rate": 1.0,
+      "mean_quality": 0.3702286190013725,
+      "mean_latency_s": 7.8908440654903815,
+      "p95_latency_s": 9.383014126335643,
+      "mean_efficiency": 0.047146174478486846
+    },
+    "ppo": {
+      "success": 128,
+      "timeout": 0,
+      "oom": 0,
+      "success_rate": 1.0,
+      "mean_quality": 0.1233042163218307,
+      "mean_latency_s": 2.9628311212344345,
+      "p95_latency_s": 4.2868958436934435,
+      "mean_efficiency": 0.04103629826043412
+    },
+    "ppo_fixed_sensing": {
+      "success": 57,
+      "timeout": 71,
+      "oom": 0,
+      "success_rate": 0.4453125,
+      "mean_quality": 0.4265625046550342,
+      "mean_latency_s": 9.870807219789604,
+      "p95_latency_s": 14.451318585786519,
+      "mean_efficiency": 0.01894042358912705
+    },
+    "ppo_fixed_cut": {
+      "success": 117,
+      "timeout": 11,
+      "oom": 0,
+      "success_rate": 0.9140625,
+      "mean_quality": 0.1233042163218307,
+      "mean_latency_s": 6.556464467544893,
+      "p95_latency_s": 11.490910927769251,
+      "mean_efficiency": 0.01853242090593462
+    },
+    "ppo_equal_shares": {
+      "success": 95,
+      "timeout": 33,
+      "oom": 0,
+      "success_rate": 0.7421875,
+      "mean_quality": 0.1233042163218307,
+      "mean_latency_s": 9.188290996290831,
+      "p95_latency_s": 32.25622987929509,
+      "mean_efficiency": 0.027460264123421563
+    }
+  }
+}
